@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 155">
+<defs>
+<linearGradient id="l"><stop stop-color="#f8a698"/><stop offset=".08" stop-color="#fff5ce"/><stop offset=".2" stop-color="#86659b"/><stop offset=".32" stop-color="#3b7be3"/><stop offset=".46" stop-color="#cefafa"/><stop offset=".72" stop-color="#ccfff7"/><stop offset=".85" stop-color="#c1ccff"/><stop offset=".94" stop-color="#fbf8dc"/><stop offset="1" stop-color="#ff735b"/></linearGradient>
+<linearGradient id="m"><stop stop-color="#53314e"/><stop offset=".42" stop-color="#95a0ff"/><stop offset=".66" stop-color="#e2daf6"/><stop offset=".85" stop-color="#c2fbff"/><stop offset="1" stop-color="#fa7759"/></linearGradient>
+</defs>
+<path fill="url(#l)" d="M4 67Q59 29 123 37C180 8 203 0 253 4Q333 10 411 40L416 46 409 54C369 26 301 8 234 8Q191 7 138 38L151 46C92 47 82 25 12 68Z"/>
+<path fill="url(#m)" d="M158 40Q279 34 336 22L414 42Q417 48 407 55Q398 31 338 33Q262 45 166 46Z"/>
+<path d="M302 57Q349 18 383 69Q354 23 302 57" fill="#d9b780"/>
+<g font-family="Arial,sans-serif"><text x="10" y="113" font-weight="bold" font-size="48" textLength="403" lengthAdjust="spacingAndGlyphs" fill="white"><tspan fill="#edce78">ГЛАВ</tspan>АВТОКРЫМ</text><text x="49" y="147" font-size="27" textLength="324" lengthAdjust="spacingAndGlyphs" fill="#ddd">Ключ к миру автомобилей</text></g></svg>
