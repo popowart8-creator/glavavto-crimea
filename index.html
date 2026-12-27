@@ -10,17 +10,60 @@ body{background:#101113;color:#fafafa}.logo img{width:181px;height:auto}nav{heig
 @media(min-width:701px){header:before{background:linear-gradient(90deg,#030303 10%,#030303ed 23%,transparent 54%),linear-gradient(#030303cc,transparent 33%,transparent 70%,#030303ea),url(car.webp) 17vw center/94% auto no-repeat}main{padding:6.5vw 0 7vw}}
 @media(min-width:701px) and (max-width:1180px){header:before{background-position:center,center,21vw center;background-size:cover,cover,auto 100%}}@media(max-width:980px){.links.open{top:95px}}
 @media(max-width:700px){nav{height:81px}.logo img{width:153px}.links.open{top:80px}header{background:#050608}.actions .primary{font-size:clamp(11px,3.4vw,15px)}.features{padding:36px 0}main{padding-top:30px}h1{font-size:11.6vw}main p{max-width:380px}}
+
+[hidden]{display:none!important}
+.actions{display:grid;grid-template-columns:auto auto auto;width:fit-content;gap:10px}
+.actions .tg,.actions .primary{padding:0 16px;gap:8px}
+.channels{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.channels .tg{padding:0 8px;color:var(--a);height:52px}
+.maxFoot{color:var(--a);font-size:24px}
+#maxBox a{margin-top:16px}
+#draft{width:100%;background:#222326;color:white;border:1px solid #555;padding:12px;border-radius:10px;margin:12px 0;font:inherit;resize:vertical}
+#copyBtn{color:var(--a);margin:0 0 12px}
+#maxBox .dismiss{position:absolute;top:10px;right:17px;font-size:28px}
+@media(max-width:1290px){.actions{grid-template-columns:1fr 1fr;width:min(340px,100%)}.actions .primary{grid-column:1/-1}.actions .tg{height:48px}}
+@media(max-width:700px){.actions{width:100%}.actions .tg{font-size:14px;padding:0 5px}footer a{display:inline-block;margin-right:22px}footer a:first-of-type{display:block}.maxFoot{vertical-align:baseline}}
 </style>
 <header><nav><a class="logo" href="#"><img src="logo.svg" alt="ГлавАвтоКрым — Ключ к миру автомобилей"></a><div class="links" onclick="this.classList.remove('open')"><a href="#cars">Автомобили</a><a href="#why">Преимущества</a><a href="#contacts">Контакты</a></div><a class="phone" href="tel:+79788049496"><svg viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1Q4 18 3 6q0-3 1-3Z"/></svg>+7 (978) 804-94-96</a><button id="menu" aria-label="Меню" onclick="document.querySelector('.links').classList.toggle('open')">☰</button></nav>
-<main><small>Бесплатный подбор авто</small><h1>Авто под заказ<br><span>в Крым</span></h1><p>Из Кореи, Китая, ОАЭ и Европы. Узнайте цену<br> с доставкой, таможней и оформлением.</p><div class="actions"><button class="primary" onclick="order()">Рассчитать стоимость <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><a class="tg" href="https://t.me/+79788049496"><svg viewBox="0 0 24 24"><path d="M2 11 21 3q2-1 1.5 2l-3 15q-.3 2-2 1L10 16q-1-.6 0-1.6l8-8-11 7q-.5.4-1.5 0L2 12.5q-2-.7 0-1.5"/></svg>Telegram</a></div></main><aside><div class="countries" id="flags"></div><button class="model" onclick="order('BMW X6 M')">BMW X6 M</button></aside></header>
+<main><small>Бесплатный подбор авто</small><h1>Авто под заказ<br><span>в Крым</span></h1><p>Из Кореи, Китая, ОАЭ и Европы. Узнайте цену<br> с доставкой, таможней и оформлением.</p><div class="actions"><button class="primary" onclick="order()">Рассчитать стоимость <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><a class="tg" href="https://t.me/+79788049496"><svg viewBox="0 0 24 24"><path d="M2 11 21 3q2-1 1.5 2l-3 15q-.3 2-2 1L10 16q-1-.6 0-1.6l8-8-11 7q-.5.4-1.5 0L2 12.5q-2-.7 0-1.5"/></svg>Telegram</a><button type="button" class="tg" onclick="openMax(false)"><svg aria-hidden="true" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path fill-rule="evenodd" d="M12 1C5 1 1 6 1 12c0 3 1 5 1 8 0 2 1 3 3 2l3-1a11 11 0 1 0 4-20Zm0 5a6 6 0 0 0-5.3 8.8L6.5 18l3-1A6 6 0 1 0 12 6Z"/></svg>MAX</button></div></main><aside><div class="countries" id="flags"></div><button class="model" onclick="order('BMW X6 M')">BMW X6 M</button></aside></header>
 <section class="features" id="why"></section><div class="catalog"><section id="cars"><h2>Автомобили под заказ</h2></section></div>
-<footer id="contacts"><section><h2>Контакты</h2><a href="tel:+79788049496">+7 (978) 804-94-96</a><a href="https://t.me/+79788049496"><span>Telegram ↗</span></a><p>Республика Крым, Симферополь, ул. Желябова, 44а</p></section></footer>
+<footer id="contacts"><section><h2>Контакты</h2><a href="tel:+79788049496">+7 (978) 804-94-96</a><a href="https://t.me/+79788049496"><span>Telegram ↗</span></a><button class="maxFoot" onclick="openMax(false)">MAX ↗</button><p>Республика Крым, Симферополь, ул. Желябова, 44а</p></section></footer>
 <dialog id="box"><button id="closeBtn" aria-label="Закрыть" onclick="box.close()">×</button><small id="counter"></small><h2 id="question"></h2><form id="requestForm">
 <div class="step"><div id="types"></div><label>Или укажите марку и модель<input id="car" placeholder="Например, BMW X6" maxlength="90"></label></div>
 <div class="step"><label>Бюджет под ключ, ₽<input type="number" min="1" id="budget" placeholder="Пока не определился"></label><label>Пожелания<input id="notes" placeholder="Страна, год, пробег, комплектация" maxlength="250"></label></div>
-<div class="step"><p id="review"></p><p>Отправьте подготовленное сообщение в Telegram, чтобы получить расчёт с доставкой в Крым.</p></div>
+<div class="step"><p id="review"></p><p>Выберите, куда отправить заявку. Подтвердите отправку в чате с менеджером.</p><div class="channels"><button class="tg" type="submit">Telegram ↗</button><button type="button" class="tg" onclick="openMax(true)"><svg aria-hidden="true" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path fill-rule="evenodd" d="M12 1C5 1 1 6 1 12c0 3 1 5 1 8 0 2 1 3 3 2l3-1a11 11 0 1 0 4-20Zm0 5a6 6 0 0 0-5.3 8.8L6.5 18l3-1A6 6 0 1 0 12 6Z"/></svg>MAX</button></div></div>
 <button class="primary" id="next"></button><button type="button" id="backBtn" onclick="showStep(step-1)">← Назад</button></form></dialog>
+<dialog id="maxBox" aria-labelledby="maxTitle">
+<button class="dismiss" aria-label="Закрыть" onclick="maxBox.close()">×</button>
+<h2 id="maxTitle">Написать в MAX</h2>
+<p id="maxInfo"></p>
+<div id="draftBlock"><textarea id="draft" aria-label="Текст заявки" rows="5" readonly></textarea>
+<button type="button" id="copyBtn" onclick="copyDraft()">Скопировать заявку</button>
+<p id="copyResult" role="status"></p></div>
+<a id="maxLink" href="https://web.max.ru/" target="_blank" rel="noopener noreferrer" class="primary">Открыть MAX ↗</a>
+</dialog>
 <script>
+const maxProfile=''
+async function copyDraft(){
+  try{
+    await navigator.clipboard.writeText(draft.value)
+    copyResult.textContent='Заявка скопирована. Вставьте её в чат и отправьте.'
+  }catch{
+    draft.focus();draft.select()
+    copyResult.textContent='Скопируйте выделенный текст и вставьте в чат.'
+  }
+}
+function openMax(withOrder){
+  if(maxProfile && !withOrder){location.href=maxProfile;return}
+  maxLink.href=maxProfile||'https://web.max.ru/'
+  maxInfo.textContent=maxProfile?'Откройте чат с менеджером в MAX.':'В MAX найдите менеджера по номеру +7 978 804-94-96.'
+  draftBlock.hidden=!withOrder
+  copyResult.textContent=''
+  draft.value=withOrder?message:''
+  maxBox.showModal()
+  if(withOrder)copyDraft()
+}
+
 const data=[['kr','Корея','Kia Sportage','Hyundai Santa Fe','Genesis GV80'],['cn','Китай','Geely Monjaro','Li Auto L7','Zeekr 001'],['ae','ОАЭ','Toyota Land Cruiser','Nissan Patrol','Lexus LX'],['eu','Европа','BMW X5','BMW X6 M','Audi Q7']]
 let step=0,choice='',message=''
 for(let type of ['Кроссовер','Седан','Внедорожник','Минивэн','Хэтчбек','Нужен совет']){
@@ -30,7 +73,7 @@ car.oninput=()=>choose('')
 function showStep(n){
 step=n;counter.textContent='Шаг '+(n+1)+' из 3';question.textContent=['Какое авто ищете?','Бюджет и детали','Ваш запрос'][n]
 document.querySelectorAll('.step').forEach((el,i)=>el.hidden=i!==n)
-backBtn.hidden=!n;next.textContent=n===2?'Перейти в Telegram ↗':'Продолжить →'
+backBtn.hidden=!n;next.hidden=n===2;next.textContent=n===2?'Перейти в Telegram ↗':'Продолжить →'
 if(n===2){message=['Здравствуйте! Прошу рассчитать стоимость авто с доставкой в Симферополь.',car.value.trim()||choice||'Нужен совет по подбору',budget.value?'Бюджет до '+Number(budget.value).toLocaleString('ru')+' ₽':'Бюджет обсуждается',notes.value].filter(Boolean).join('\n');review.textContent=message}}
 function order(name='',country=''){requestForm.reset();choose('');car.value=name;notes.value=country;showStep(name?1:0);box.showModal()}
 for(let [code,country,...models] of data){
